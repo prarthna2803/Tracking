@@ -275,17 +275,3 @@ This project builds on:
 * [MOTIP](https://github.com/MCG-NJU/MOTIP)
 * [TrackEval](https://github.com/JonathonLuiten/TrackEval)
 
----
-
-## 📝 Citation
-
-If you use the FDTA baseline, please cite the original paper:
-
-```bibtex
-@article{shao2025fdta,
-  title={From Detection to Association: Learning Discriminative Object Embeddings for Multi-Object Tracking},
-  author={Shao, Yuqing and Yang, Yuchen and Yu, Rui and Li, Weilong and Guo, Xu and Yan, Huaicheng and Wang, Wei and Sun, Xiao},
-  journal={arXiv preprint arXiv:2512.02392},
-  year={2025}
-}
-```
